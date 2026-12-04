@@ -23,7 +23,7 @@ Português (nativo) · English (B1)
 
 ## Sobre
 
-Estudante de Ciência da Computação (UNIFAPI, 4º período) e técnico em Desenvolvimento de Sistemas (IFPI).
+Estudante de Ciência da Computação (UNIFAPI, 5º período) e técnico em Desenvolvimento de Sistemas (IFPI).
 
 Construo APIs REST com Python, com foco em testes, Docker e separação de responsabilidades. Busco vaga de estágio ou júnior em back-end e atendo projetos freelance de web.
 
