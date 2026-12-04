@@ -105,4 +105,3 @@ Construo APIs REST com Python, com foco em testes, Docker e separação de respo
 ## Contato
 
 Aberto a oportunidades de estágio, vaga júnior e projetos freelance.
-[LinkedIn](https://linkedin.com/in/fabiojnrdev) · [E-mail](mailto:fabiojnr.dev@gmail.com)
